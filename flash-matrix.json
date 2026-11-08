@@ -1,5 +1,5 @@
 {
-  "modifiedOn": "Wednesday, 30 Sep 2026",
+  "modifiedOn": "Sunday, 08 Nov 2026",
   "matrix": {
     "top-level": {
       "ArgumentError": {
@@ -1769,7 +1769,7 @@
         "shumway": "Partially",
         "lightspark": "Partially",
         "gnash": "No",
-        "ruffle": "Partially",
+        "ruffle": "Yes",
         "awayfl": "No"
       },
       "CollatorMode": {
